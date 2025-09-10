@@ -1,0 +1,36 @@
+# .dockerignore
+
+# Ignore the virtual environment folder
+.venv/
+venv/
+
+# Ignore the Weights & Biases local artifacts folder
+wandb/
+
+# Ignore Python bytecode and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore IDE and editor-specific folders
+.vscode/
+.idea/
+.project
+.pydevproject
+
+# Ignore Git folder
+.git/
+
+# Ignore local environment variable files (CRITICAL for security)
+.env
+*.env
+
+# Ignore the dockerignore file itself and the Dockerfile
+.dockerignore
+Dockerfile
+Dockerfile.cuda
+
+
+# ignore test file
+test.py
